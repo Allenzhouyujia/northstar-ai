@@ -10,6 +10,7 @@ export function SiteFooter() {
         <div>
           <p className="foot-disc">{disclaimer}</p>
           <p>Built for WAICY · Python, OR-Tools, NetworkX, FastAPI, React, MapLibre · open data: OurAirports, Statistics Canada, Natural Earth</p>
+          <p>Mentor: <a href="https://allenzhouyujia.com" style={{ textDecoration: 'underline' }}>Allen Zhou</a></p>
         </div>
         <nav aria-label="Footer">
           <a href={HREF.home}>Home</a>
